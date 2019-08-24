@@ -9,6 +9,7 @@
 </p>
 <p align="left">
 MapMint4ME
+ Cloud Anchor
 </p>
 
 ## Google Summer of Code 2017
