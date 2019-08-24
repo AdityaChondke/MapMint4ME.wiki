@@ -8,7 +8,7 @@
 <img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/ruler.png" width="75" height="75">
 </p>
 
-MapMint4ME____+_____Cloud Anchor
+MapMint4ME___+_____Cloud Anchor__AR-Drawing__AR-Scale
 
 ## Google Summer of Code 2017
 
