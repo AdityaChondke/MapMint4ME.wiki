@@ -46,3 +46,9 @@ Augmented Reality support is added to the MapMint4ME along with the above-mentio
 * **AR Draw:** [AR Drawing](https://experiments.withgoogle.com/arcore-drawing) allows the user to draw white lines in 3d space. It was initially made as a quick experiment of how to combine ARCore with openFrameworks but was expanded with native implementation in Java. It mainly has the functionality of detecting the 3d plane the user is drawing. For lines, there are three settings line width, smoothness and distance scale.
 
 * **AR Scale:** Add functionality of measuring distance in realtime using an Augmented Reality ruler. The feature added can measure distance in horizontal along the plane detected or perpendicular to the surface detected. The distance measure is displayed in realtime. It also has the functionality to measure multiple distances in random directions by adding various drop points in the path of measurement.
+
+### Future Opportunities:
+
+### Working and Example:
+
+### Link to Project's OSGeo Wikipage: 
