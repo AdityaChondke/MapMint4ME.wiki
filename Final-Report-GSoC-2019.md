@@ -2,6 +2,7 @@
 
 <p align="left">
 <img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/cloudanchor.png" width="50" height="50">
+<img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/plus.png" width="50" height="50">
 </p>
 
 ## Google Summer of Code 2017
