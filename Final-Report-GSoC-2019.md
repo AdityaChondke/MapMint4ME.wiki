@@ -40,3 +40,5 @@ Augmented Reality support is added to the MapMint4ME along with the above-mentio
 <p align="center">
 <img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/comb.jpg" width="700" height="500" >
 </p>
+
+* **Cloud Anchor:** [Cloud Anchors](https://codelabs.developers.google.com/codelabs/arcore-cloud-anchors/#0) gives you the ability to create AR apps that share a common frame-of-reference, enabling multiple users to place virtual content in the same real-world location. A fundamental concept in ARCore is that of an Anchor, which describes a fixed position in the real world. The value of an Anchor's pose is automatically adjusted by ARCore as its motion tracking improves over time. Cloud Anchors are Anchors that are hosted in the cloud and can be resolved by multiple users to establish a common frame of reference across users and their devices.
