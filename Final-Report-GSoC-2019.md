@@ -1,7 +1,7 @@
 # Adding Augmented Reality (AR) support to the MapMint4ME Android Application
 
 <p align="left">
-<img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/mapmint.webp" width="100" height="100">
+<img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/mapmint.webp" width="80" height="80">
 <img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/plus.png" width="80" height="80">
 </p>
 
