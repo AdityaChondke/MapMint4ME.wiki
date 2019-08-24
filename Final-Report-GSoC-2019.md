@@ -30,7 +30,10 @@ The project focuses on **Adding Augmented Reality (AR) support to MapMint4ME And
 
 ### MapMint4ME before GSoC 2019:
 
-MapMint4ME is an android application with the capability to record data on the field to take photos, record their position, and view their current location on a map based on the configuration settings of their MapMint server. When the user returns to a place with access to the internet, the recorded data can be uploaded back to the MapMint server. 
+MapMint4ME is an android application with the capability to record data on the field to take photos, record their position, and view their current location on a map based on the configuration settings of their MapMint server. When the user returns to a place with access to the internet, the recorded data can be uploaded back to the MapMint server. MapMint4ME is also able to store media files and able to receive data directly from sensors. 
 
 
-### Updates in MapMint4ME during GSoC 2019 :
+### Updates in MapMint4ME during GSoC 2019:
+
+Augmented Reality support is added to the MapMint4ME along with the above-mentioned features. Under Augmented Reality stream mainly three different features were added to the MapMint4ME using **Google ARCore**. The added features are as follows:
+* **Cloud Anchor** : Cloud Anchor  
