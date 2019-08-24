@@ -1,8 +1,8 @@
 # Adding Augmented Reality (AR) support to the MapMint4ME Android Application
 
 <p align="left">
-<img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/cloudanchor.png" width="50" height="50">
-<img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/plus.png" width="30" height="30">
+<img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/cloudanchor.png" width="100" height="100">
+<img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/plus.png" width="50" height="50">
 </p>
 
 ## Google Summer of Code 2017
