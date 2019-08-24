@@ -6,9 +6,8 @@
 
 ## Google Summer of Code 2017
 
-* Author   - Rajat Shinde
+* Author   - Aditya Chondke
 * Mentor 1 - [Gérald Fenoy](https://wiki.osgeo.org/wiki/User:Djay)
-* Mentor 2 - [Sittichai Choosumrong](https://wiki.osgeo.org/wiki/User:Sittichai_choosumrong)
-* Mentor 3 - [Milan Antonovic](https://wiki.osgeo.org/wiki/Milan_Antonovic) 
+* Mentor 2 - [Rajat Shinde](http://bighome.iitb.ac.in/~rajatshinde)
 * Organization - [OSGeo](http://www.osgeo.org/), [MapMint](http://mapmint.com/)
 * Developer Community - [The ZOO Project](http://www.zoo-project.org/)
