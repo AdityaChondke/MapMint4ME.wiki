@@ -40,5 +40,5 @@ Augmented Reality support is added to the MapMint4ME along with the above-mentio
 
 
 <p align="center">
-<img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/comb.jpg" width="200" height="200" >
+<img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/comb.jpg" width="1000" height="1000" >
 </p>
