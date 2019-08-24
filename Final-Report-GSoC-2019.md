@@ -8,8 +8,7 @@
 <img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/ruler.png" width="75" height="75">
 </p>
 <p align="left">
-MapMint4ME
- Cloud Anchor
+MapMint4ME \\ Cloud Anchor
 </p>
 
 ## Google Summer of Code 2017
