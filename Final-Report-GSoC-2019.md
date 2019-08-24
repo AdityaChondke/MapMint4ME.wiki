@@ -28,6 +28,8 @@ MapMint4ME is an android application for MapMint web service. The android applic
 The project focuses on **Adding Augmented Reality (AR) support to MapMint4ME Android Application**. The motivation for the project was to improve field data collection. The Augmented reality features allow the user to store more detailed information with support to draw in 3-D space, measure distances and drop markers for feature reference in realtime for better sharing and collection of features about a location.
 
 
- 
+### MapMint4ME before GSoC 2019
+
+
 
 
