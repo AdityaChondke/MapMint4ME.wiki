@@ -5,7 +5,7 @@
 <img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/plus.png" width="80" height="80">
 <img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/cloudanchor.png" width="90" height="90">
 <img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/ardraw.png" width="90" height="90">
-<img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/ruler.png" width="90" height="90">
+
 </p>
 
 ## Google Summer of Code 2017
