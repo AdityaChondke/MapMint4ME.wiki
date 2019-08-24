@@ -36,4 +36,4 @@ MapMint4ME is an android application with the capability to record data on the f
 ### Updates in MapMint4ME during GSoC 2019:
 
 Augmented Reality support is added to the MapMint4ME along with the above-mentioned features. Under Augmented Reality stream mainly three different features were added to the MapMint4ME using **Google ARCore**. The added features are as follows:
-* **Cloud Anchor** : Cloud Anchor  
+* **Cloud Anchor:** Cloud Anchors gives you the ability to create AR apps that share a common frame-of-reference, enabling multiple users to place virtual content in the same real-world location. A fundamental concept in ARCore is that of an Anchor, which describes a fixed position in the real world. The value of an Anchor's pose is automatically adjusted by ARCore as its motion tracking improves over time. Cloud Anchors are Anchors that are hosted in the cloud and can be resolved by multiple users to establish a common frame of reference across users and their devices.
