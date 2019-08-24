@@ -19,4 +19,4 @@
 
 ### Abstract 
 MapMint is a geographic information system (GIS) software on the Internet which facilitate the deployment of spatial data infrastructures (SDI). The SDI provides a basis for spatial data discovery, evaluation, and application for users. For this specific project, SDI consists of two parts tools MapMint web application and the MapMint4ME android application and data which includes GPS location, uploaded images and files. MapMint centralizes the process thus simplifying various GIS and WebGIS functionality. Different functionality provided by the application based on user rights are :
-* Importing and storing vector and raster GIS data
+* #Importing and storing vector and raster GIS data
