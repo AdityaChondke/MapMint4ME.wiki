@@ -22,6 +22,8 @@ MapMint is a geographic information system (GIS) software on the Internet which 
 * Importing and storing vector and raster GIS data:  Vector data are a representation of real-world data using points, lines and polygons. This representation makes it easier to query and create a topographic relationship between objects in the image. Raster data consist of a matrix of cells (or pixels) where each cell value represent information.
 * Support for querying and publishing geographic data using  WFS, WMS and WMTS standards:  The Open Geospatial Consortium (OGC)  Web Feature Service (WFS) interface standard provides an interface allowing a request for geospatial features across the web using platform-independent calls. Web Map Service (WMS) is also a standard protocol developed by OGC for serving georeferenced map over the internet. Web Map Tile Service (WMTS) shows pre-rendered or run-time computed georeferenced map tiles over the internet example google maps
 * Support for composing and storing maps:  The application allows the user to compose and store maps as the project (map files), configure and generate mapping applications and run the cartographic portal along with viewing and sharing maps
+
+
 MapMint4ME is an android application for MapMint web service. The android application is built on top of ZOO-Project. ZOO- project is an open WPS platform. ZOO-Project acts as SDI for the android application and gives user convenience to built their own map and application using MapServer and GDAL.
 
 
