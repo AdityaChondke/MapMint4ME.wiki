@@ -10,7 +10,7 @@
 
 ## Google Summer of Code 2017
 
-* Author   - Aditya Chondke
+* Author   - [Aditya Chondke] (https://wiki.osgeo.org/wiki/User:Aditya_Chondke)
 * Mentor 1 - [Gérald Fenoy](https://wiki.osgeo.org/wiki/User:Djay)
 * Mentor 2 - [Rajat Shinde](http://bighome.iitb.ac.in/~rajatshinde)
 * Organization - [OSGeo](http://www.osgeo.org/), [MapMint](http://mapmint.com/)
