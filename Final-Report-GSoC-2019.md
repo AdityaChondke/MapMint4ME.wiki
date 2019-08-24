@@ -24,7 +24,7 @@ MapMint is a geographic information system (GIS) software on the Internet which 
 * **Support for composing and storing maps:**  The application allows the user to compose and store maps as the project (map files), configure and generate mapping applications and run the cartographic portal along with viewing and sharing maps
 
 
-MapMint4ME is an android application for MapMint web service. The android application is built on top of [ZOO-Project](http://zoo-project.org/). ZOO- project is an open WPS platform. ZOO-Project acts as SDI for the android application and gives user convenience to built their own map and application using MapServer and GDAL.
+MapMint4ME is an android application for MapMint web service. The android application is built on top of [ZOO-Project](http://zoo-project.org/). ZOO-Project is an open WPS platform. ZOO-Project acts as SDI for the android application and gives user convenience to built their own map and application using MapServer and GDAL.
 
 
 
