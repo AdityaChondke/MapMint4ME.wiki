@@ -10,7 +10,7 @@ There are 3 new Augmented Reality functionalities added to MapMint4ME following 
  Cloud Anchors gives you the ability to create AR apps that share a common frame-of-reference, enabling multiple users to place virtual content in the same real-world location. Cloud Anchor uses Firebase to store references of the anchor id generated. The Anchor Id's are long and impossible to remember so an anchor room code is generated for each anchor id and the user just have remember the anchor 
 
 <p align="center">
-<img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/Com1.jpg" width="1080" height="2160" >
+<img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/Com1.jpg" width="200" height="400" >
 </p>
 
 Open Edit option on the home page of MapMint4ME
