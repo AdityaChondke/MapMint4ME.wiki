@@ -47,8 +47,10 @@ Augmented Reality support is added to the MapMint4ME along with the above-mentio
 
 * **AR Scale:** Add functionality of measuring distance in realtime using an Augmented Reality ruler. The feature added can measure distance in horizontal along the plane detected or perpendicular to the surface detected. The distance measure is displayed in realtime. It also has the functionality to measure multiple distances in random directions by adding various drop points in the path of measurement.
 
-### Future Opportunities: There are endless possibilities what we can do with [Augmented Reality](https://experiments.withgoogle.com/collection/ar). Adding more Augmented Reality support based on requirements can improve field data collection surely. Some of the updates that could be on AR Drawing as presently it cannot be shared between devices. 
+### Future Opportunities: 
+
+There are endless possibilities what we can do with [Augmented Reality](https://experiments.withgoogle.com/collection/ar). Adding more Augmented Reality support based on requirements can improve field data collection surely. Some of the updates that could be on AR Drawing as presently it cannot be shared between devices. 
 
 ### Working and Example:
 
-### Link to Project's OSGeo Wiki-page: (Wiki-Page Link](https://wiki.osgeo.org/wiki/GSoC_2019_Adding_Augmented_Reality_(AR)_support_to_the_MapMint4ME_Android_Application)
+### Link to Project's OSGeo Wiki-page: [Wiki-Page Link](https://wiki.osgeo.org/wiki/GSoC_2019_Adding_Augmented_Reality_(AR)_support_to_the_MapMint4ME_Android_Application)
