@@ -51,6 +51,7 @@ Augmented Reality support is added to the MapMint4ME along with the above-mentio
 
 There are endless possibilities what we can do with [Augmented Reality](https://experiments.withgoogle.com/collection/ar). Adding more Augmented Reality support based on requirements can improve field data collection surely. Some of the updates that could be on AR Drawing as presently it cannot be shared between devices. 
 
-### Working and Example:
+### Working and Example: An tutorial on how to use added functionalities and detailed stepwise working of the background of the MapMint4ME can be seen in the following link. [Example]
+
 
 ### Link to Project's OSGeo Wiki-page: [Wiki-Page Link](https://wiki.osgeo.org/wiki/GSoC_2019_Adding_Augmented_Reality_(AR)_support_to_the_MapMint4ME_Android_Application)
