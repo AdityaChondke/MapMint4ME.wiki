@@ -4,6 +4,6 @@ The first thing that we need to make sure before using any AR feature on a mobil
 Understanding the working and develop using ARCore some [Fundamental concepts of ARCore](https://developers.google.com/ar/discover/concepts) must be studied. ARCore enables experiences that can make virtual content appear to rest on real surfaces or be attached to real-world locations. 
 If the device doesn't have an ARCore support then the app can be tested through Android Emulator in Android Studio. There are a few basic requirements and steps to add [AR support to Android Emulator](https://wiki.osgeo.org/wiki/GSoC_2019_Adding_Augmented_Reality_(AR)_support_to_the_MapMint4ME_Android_Application)
 
-There are 3 new Augmented Reality functionalities added to MapMint4ME following explains how to use them:
+There are 3 new Augmented Reality functionalities added to MapMint4ME following is an example:
 * **Cloud Anchor:**
   
