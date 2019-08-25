@@ -98,10 +98,10 @@ Here are video link tutorial of using Cloud Anchor [Creating Anchor](https://dri
 
 Add functionality of measuring distance in realtime using an Augmented Reality ruler. The feature added can measure distance in horizontal along the plane detected or perpendicular to the surface detected.
 
-Tap on the screen to place a cube on the node points. The selected cube will be shown in pink colour and the unselected cube will be shown in green colour.
+Tap on the screen to place a cube on the node points. The selected cube will be shown in pink color and the unselected cube will be shown in green color.
 
 <p align="center">
-<img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/CA1.jpg" width="400" height="700" >
+<img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/Com2.jpg" width="400" height="700" >
 </p>
 
 <p align="center">
