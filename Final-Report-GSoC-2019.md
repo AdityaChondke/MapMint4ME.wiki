@@ -34,7 +34,7 @@ MapMint4ME is an android application with the capability to record data on the f
 
 
 <p align="center">
-<img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/mapmint-arch.png" width="600" height="400" >
+<img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/mapmint-arch.png" width="700" height="500" >
 </p>
 
 
