@@ -108,6 +108,6 @@ Tap on the screen to place a cube on the node points. The selected cube will be 
 <img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/Scale.jpg" width="400" height="700" >
 </p>
 
-## ARScale Video Link: 
+## AR Scale Video Link: 
 
 Here is a video link tutorial of using [AR Scale](https://drive.google.com/file/d/1DN2euuZlaci0b15xJjxx9j2NzUTqZmVV/view?usp=sharing)
