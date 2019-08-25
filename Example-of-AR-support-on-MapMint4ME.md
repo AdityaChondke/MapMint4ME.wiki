@@ -13,7 +13,7 @@ There are 3 new Augmented Reality functionalities added to MapMint4ME following 
 <img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/Com1.jpg" width="400" height="800" >
 </p>
 
-Open Edit option on the home page of MapMint4ME
+#### **Open Edit option on the home page of MapMint4ME**
 
 <p align="center">
 <img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/Com2.jpg" width="900" height="600" >
