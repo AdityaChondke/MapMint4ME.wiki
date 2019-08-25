@@ -61,4 +61,4 @@ If the Anchor room code is available over the Firebase then it's loaded else an 
 
 ## Video Link: 
 
-Here are video link tutorial of using Cloud Anchor [Creating Anchor](https://drive.google.com/file/d/1l7CM7cM0lg0X7rldtdVB-aOLPxkX_EGm/view?usp=sharing) and [Resolving Anchor](https://drive.google.com/file/d/1WnfDeTV-hwr422ReH9v20pQkQOI9m0_t/view?usp=sharing)
+Here are video link tutorial of using Cloud Anchor [Creating Anchor](https://drive.google.com/file/d/1l7CM7cM0lg0X7rldtdVB-aOLPxkX_EGm/view?usp=sharing) and [Resolving Anchor](https://drive.google.com/open?id=1tpPIiwm1KBApgETnm0Yx9XuKy-KMO5we)
