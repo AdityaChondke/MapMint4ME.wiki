@@ -1,1 +1,4 @@
-Details
+# Augmented Reality Support to MapMint4ME Example:
+
+The first thing that we need to make sure before using any AR feature on a mobile device is the support of [ARCore](https://developers.google.com/ar/discover/) library on the device. There are a limited number of devices presently with ARCore support here is a list of [ARCore Supported Devices](https://developers.google.com/ar/discover/supported-devices).
+Understanding the working and develop using ARCore some [Fundamental concepts of ARCore](https://developers.google.com/ar/discover/concepts) must be studied. ARCore enables experiences that can make virtual content appear to rest on real surfaces or be attached to real-world locations. 
