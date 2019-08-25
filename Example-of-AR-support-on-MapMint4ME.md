@@ -59,6 +59,28 @@ If the Anchor room code is available over the Firebase then it's loaded else an 
 
 
 
-## Video Link: 
+## Cloud Anchor Video Link: 
 
 Here are video link tutorial of using Cloud Anchor [Creating Anchor](https://drive.google.com/file/d/1l7CM7cM0lg0X7rldtdVB-aOLPxkX_EGm/view?usp=sharing) and [Resolving Anchor](https://drive.google.com/open?id=1tpPIiwm1KBApgETnm0Yx9XuKy-KMO5we)
+
+
+## AR Drawing:
+AR Drawing allows the user to draw white lines in 3d space. Open AR Drawing by clicking the button in the Edit window. 
+
+
+<p align="center">
+<img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/Drawset.jpg" width="400" height="700" >
+</p>
+### Tap on the clear icon to clean everything drawn from the start of session and click on undo to remove one step
+<p align="center">
+<img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/Drawclear.jpg" width="400" height="700" >
+</p>
+
+<p align="center">
+<img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/DrawTest.jpg" width="400" height="700" >
+</p>
+
+<p align="center">
+<img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/Com2.jpg" width="400" height="700" >
+</p>
+
