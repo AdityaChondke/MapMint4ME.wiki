@@ -8,7 +8,7 @@
 <img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/ruler.png" width="75" height="75">
 </p>
 
-## Google Summer of Code 2017
+## Google Summer of Code 2019
 
 * Author   - [Aditya Chondke](https://wiki.osgeo.org/wiki/User:Aditya_Chondke)
 * Mentor 1 - [Gérald Fenoy](https://wiki.osgeo.org/wiki/User:Djay)
