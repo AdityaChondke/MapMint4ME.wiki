@@ -40,5 +40,5 @@ It detects the surface and shows a dotted pattern over the surface detected.
 #### Cloud Anchor generated and shown as Toast and stored to Google Firebase:
 
 <p align="center">
-<img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/Firebase.jpg" width="400" height="700" >
+<img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/Firebase.png" width="700" height="600" >
 </p>
