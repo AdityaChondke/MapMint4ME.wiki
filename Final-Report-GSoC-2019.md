@@ -32,10 +32,10 @@ The project focuses on **Adding Augmented Reality (AR) support to MapMint4ME And
 
 MapMint4ME is an android application with the capability to record data on the field to take photos, record their position, and view their current location on a map based on the configuration settings of their MapMint server. When the user returns to a place with access to the internet, the recorded data can be uploaded back to the MapMint server. MapMint4ME is also able to store media files and able to receive data directly from sensors. 
 
-<p align="center">
-<img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/comb.jpg" width="900" height="600" >
-</p>
 
+<p align="center">
+<img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/mapmint-arch.png" width="900" height="600" >
+</p>
 
 
 ### Updates in MapMint4ME during GSoC 2019:
@@ -43,7 +43,7 @@ MapMint4ME is an android application with the capability to record data on the f
 Augmented Reality support is added to the MapMint4ME along with the above-mentioned features. Under Augmented Reality stream mainly three different features were added to the MapMint4ME using [Google ARCore](https://developers.google.com/ar/discover/). The added features are as follows:
 
 <p align="center">
-<img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/ampmint-arch.png" width="900" height="600" >
+<img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/comb.jpg" width="900" height="600" >
 </p>
 
 * **Cloud Anchor:** [Cloud Anchors](https://codelabs.developers.google.com/codelabs/arcore-cloud-anchors/#0) gives you the ability to create AR apps that share a common frame-of-reference, enabling multiple users to place virtual content in the same real-world location. A fundamental concept in ARCore is that of an Anchor, which describes a fixed position in the real world. The value of an Anchor's pose is automatically adjusted by ARCore as its motion tracking improves over time. Cloud Anchors are Anchors that are hosted in the cloud and can be resolved by multiple users to establish a common frame of reference across users and their devices. To share Cloud Anchor Id's among different user [Google Firebase](https://firebase.google.com/docs/android/setup) is used.
