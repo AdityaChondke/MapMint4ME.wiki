@@ -18,7 +18,7 @@ AR Drawing allows the user to draw white lines in 3d space. Open AR Drawing by c
 <img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/Drawset.jpg" width="400" height="700" >
 </p>
 
-#### Tap on the clear icon to clean everything drawn from the start of session and click on undo to remove one step
+#### Tap on the clear icon to clean everything drawn from the start of the session and click on undo to remove one step
 
 <p align="center">
 <img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/Drawclear.jpg" width="400" height="700" >
@@ -36,7 +36,7 @@ Here is a video link tutorial of using [AR Draw](https://drive.google.com/file/d
 
 ## Cloud Anchor:
   
- Cloud Anchors gives you the ability to create AR apps that share a common frame-of-reference, enabling multiple users to place virtual content in the same real-world location. Cloud Anchor uses Firebase to store references of the anchor id generated. The Anchor Id's are long and impossible to remember so an anchor room code is generated for each anchor id and the user just have remember the anchor 
+ Cloud Anchors gives you the ability to create AR apps that share a common frame-of-reference, enabling multiple users to place virtual content in the same real-world location. Cloud Anchor uses Firebase to store references of the anchor id generated. The Anchor Id's are long and impossible to remember so an anchor room code is generated for each anchor id and the user just have remembered the anchor 
 
 <p align="center">
 <img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/Com1.jpg" width="400" height="700" >
@@ -75,7 +75,7 @@ It detects the surface and shows a dotted pattern over the surface detected.
 
 ### To Resolve Saved Anchor:
 
-To resolve the saved anchor enter Anchor room code on the edittext at the right top corner of the screen and click resolve button.
+To resolve the saved anchor enter Anchor room code on the edit text at the right top corner of the screen and click resolve button.
 If the Anchor room code is available over the Firebase then it's loaded else an error toast is shown
 
 <p align="center">
