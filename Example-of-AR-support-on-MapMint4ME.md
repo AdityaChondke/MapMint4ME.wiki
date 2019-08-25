@@ -34,6 +34,7 @@ AR Drawing allows the user to draw white lines in 3d space. Open AR Drawing by c
 
 Here is a video link tutorial of using [AR Draw](https://drive.google.com/file/d/19m8A9UESSnDR57iqy1tlLm1gcvI464cb/view?usp=sharing) 
 
+
 ## Cloud Anchor:
   
  Cloud Anchors gives you the ability to create AR apps that share a common frame-of-reference, enabling multiple users to place virtual content in the same real-world location. Cloud Anchor uses Firebase to store references of the anchor id generated. The Anchor Id's are long and impossible to remember so an anchor room code is generated for each anchor id and the user just have remembered the anchor 
@@ -92,3 +93,21 @@ If the Anchor room code is available over the Firebase then it's loaded else an 
 
 Here are video link tutorial of using Cloud Anchor [Creating Anchor](https://drive.google.com/file/d/1l7CM7cM0lg0X7rldtdVB-aOLPxkX_EGm/view?usp=sharing) and [Resolving Anchor](https://drive.google.com/open?id=1tpPIiwm1KBApgETnm0Yx9XuKy-KMO5we)
 
+
+## AR Scale:
+
+Add functionality of measuring distance in realtime using an Augmented Reality ruler. The feature added can measure distance in horizontal along the plane detected or perpendicular to the surface detected.
+
+Tap on the screen to place a cube on the node points. The selected cube will be shown in pink colour and the unselected cube will be shown in green colour.
+
+<p align="center">
+<img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/CA1.jpg" width="400" height="700" >
+</p>
+
+<p align="center">
+<img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/Scale.jpg" width="400" height="700" >
+</p>
+
+## ARScale Video Link: 
+
+Here is a video link tutorial of using [AR Scale](https://drive.google.com/file/d/1DN2euuZlaci0b15xJjxx9j2NzUTqZmVV/view?usp=sharing)
