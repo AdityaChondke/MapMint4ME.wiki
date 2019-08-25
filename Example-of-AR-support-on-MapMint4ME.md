@@ -87,4 +87,4 @@ AR Drawing allows the user to draw white lines in 3d space. Open AR Drawing by c
 
 ## AR Drawing Video Link: 
 
-Here is video link tutorial of using [AR Draw (https://drive.google.com/file/d/19m8A9UESSnDR57iqy1tlLm1gcvI464cb/view?usp=sharing) 
+Here is a video link tutorial of using [AR Draw](https://drive.google.com/file/d/19m8A9UESSnDR57iqy1tlLm1gcvI464cb/view?usp=sharing) 
