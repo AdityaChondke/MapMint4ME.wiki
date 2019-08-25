@@ -15,11 +15,17 @@ There are 3 new Augmented Reality functionalities added to MapMint4ME following 
 
 #### Open Edit option on the home page of MapMint4ME
 
+
+
 <p align="center">
 <img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/Com2.jpg" width="400" height="700" >
 </p>
 
-#### Select Cloud Anchor Button to launch CloudAnchor activity
+#### Select Cloud Anchor Button to launch CloudAnchor activity:
+
+It detects the surface and shows a dotted pattern over the surface detected.
+
+
 
 <p align="center">
 <img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/CA1.jpg" width="400" height="700" >
