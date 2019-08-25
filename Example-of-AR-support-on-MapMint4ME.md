@@ -7,3 +7,21 @@ If the device doesn't have an ARCore support then the app can be tested through 
 There are 3 new Augmented Reality functionalities added to MapMint4ME following is an example:
 * **Cloud Anchor:**
   
+ Cloud Anchors gives you the ability to create AR apps that share a common frame-of-reference, enabling multiple users to place virtual content in the same real-world location. Cloud Anchor uses Firebase to store references of the anchor id generated. The Anchor Id's are long and impossible to remember so an anchor room code is generated for each anchor id and the user just have remember the anchor 
+
+<p align="center">
+<img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/Com1.jpg" width="900" height="600" >
+</p>
+
+Open Edit option on the home page of MapMint4ME
+
+<p align="center">
+<img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/Com2.jpg" width="900" height="600" >
+</p>
+
+Select Cloud Anchor Button to lauch CloudAnchor activity
+
+<p align="center">
+<img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/CA1.jpg" width="900" height="600" >
+</p>
+
