@@ -26,8 +26,19 @@ There are 3 new Augmented Reality functionalities added to MapMint4ME following 
 It detects the surface and shows a dotted pattern over the surface detected.
 
 
-
 <p align="center">
 <img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/CA1.jpg" width="400" height="700" >
 </p>
 
+
+#### Tap on the screen to place an object over the plane and generate cloud Anchor Id:
+
+<p align="center">
+<img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/CASS.jpg" width="400" height="700" >
+</p>
+
+#### Cloud Anchor generated and shown as Toast and stored to Google Firebase:
+
+<p align="center">
+<img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/Firebase.jpg" width="400" height="700" >
+</p>
