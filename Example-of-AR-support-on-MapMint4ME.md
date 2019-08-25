@@ -44,7 +44,7 @@ It detects the surface and shows a dotted pattern over the surface detected.
 </p>
 
 
-## To Resolve Saved Anchor:
+### To Resolve Saved Anchor:
 
 To resolve the saved anchor enter Anchor room code on the edittext at the right top corner of the screen and click resolve button.
 If the Anchor room code is available over the Firebase then it's loaded else an error toast is shown
@@ -67,6 +67,10 @@ Here are video link tutorial of using Cloud Anchor [Creating Anchor](https://dri
 ## AR Drawing:
 AR Drawing allows the user to draw white lines in 3d space. Open AR Drawing by clicking the button in the Edit window. 
 
+<p align="center">
+<img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/Com2.jpg" width="400" height="700" >
+</p>
+
 
 <p align="center">
 <img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/Drawset.jpg" width="400" height="700" >
@@ -80,7 +84,4 @@ AR Drawing allows the user to draw white lines in 3d space. Open AR Drawing by c
 <img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/DrawTest.jpg" width="400" height="700" >
 </p>
 
-<p align="center">
-<img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/Com2.jpg" width="400" height="700" >
-</p>
 
