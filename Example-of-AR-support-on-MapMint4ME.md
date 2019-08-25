@@ -5,7 +5,7 @@ Understanding the working and develop using ARCore some [Fundamental concepts of
 If the device doesn't have an ARCore support then the app can be tested through Android Emulator in Android Studio. There are a few basic requirements and steps to add [AR support to Android Emulator](https://wiki.osgeo.org/wiki/GSoC_2019_Adding_Augmented_Reality_(AR)_support_to_the_MapMint4ME_Android_Application)
 
 There are 3 new Augmented Reality functionalities added to MapMint4ME following is an example:
-* **Cloud Anchor:**
+## Cloud Anchor:
   
  Cloud Anchors gives you the ability to create AR apps that share a common frame-of-reference, enabling multiple users to place virtual content in the same real-world location. Cloud Anchor uses Firebase to store references of the anchor id generated. The Anchor Id's are long and impossible to remember so an anchor room code is generated for each anchor id and the user just have remember the anchor 
 
