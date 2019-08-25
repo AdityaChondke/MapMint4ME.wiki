@@ -42,3 +42,19 @@ It detects the surface and shows a dotted pattern over the surface detected.
 <p align="center">
 <img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/Firebase.png" width="1200" height="600" >
 </p>
+
+
+## To Resolve Saved Anchor:
+
+To resolve the saved anchor enter Anchor room code on the edittext at the right top corner of the screen and click resolve button.
+If the Anchor room code is available over the Firebase then it's loaded else an error toast is shown
+
+<p align="center">
+<img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/CA4.jpg" width="400" height="700" >
+</p>
+
+<p align="center">
+<img src="https://github.com/AdityaChondke/MapMint4ME/blob/imagesrc/images/CAS.jpg" width="400" height="700" >
+</p>
+
+
