@@ -59,8 +59,6 @@ There are endless possibilities what we can do with [Augmented Reality](https://
 ### Working and Example: 
 A tutorial on how to use added functionalities and detailed stepwise working of the background of the MapMint4ME can be seen in the following link. [Example](https://github.com/AdityaChondke/MapMint4ME/wiki/Example-of-AR-support-on-MapMint4ME)
 
-### Link to Repository:
-
-[Mapmint4ME](https://github.com/AdityaChondke/MapMint4ME)
+### Link to Repository: [Mapmint4ME](https://github.com/AdityaChondke/MapMint4ME)
 
 ### Link to Project's OSGeo Wiki-page: [Wiki-Page Link](https://wiki.osgeo.org/wiki/GSoC_2019_Adding_Augmented_Reality_(AR)_support_to_the_MapMint4ME_Android_Application)
