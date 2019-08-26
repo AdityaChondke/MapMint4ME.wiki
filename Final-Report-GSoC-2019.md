@@ -73,3 +73,8 @@ A tutorial on how to use added functionalities and detailed stepwise working of 
 * https://github.com/AdityaChondke/MapMint4ME3
 * https://github.com/AdityaChondke/cloud_anchor_java
 * https://github.com/AdityaChondke/ar-drawing-java
+
+### Other Important Links:
+
+####[GitHub Wiki page](https://github.com/AdityaChondke/MapMint4ME/wik)
+####[Google Drive Folder with Videos & APK](https://drive.google.com/open?id=1Y0-mqf3mnpkvpKMNgYJbLYszM6_mas4Z)
