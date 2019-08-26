@@ -76,5 +76,5 @@ A tutorial on how to use added functionalities and detailed stepwise working of 
 
 ### Other Important Links:
 
-####[GitHub Wiki page](https://github.com/AdityaChondke/MapMint4ME/wik)
-####[Google Drive Folder with Videos & APK](https://drive.google.com/open?id=1Y0-mqf3mnpkvpKMNgYJbLYszM6_mas4Z)
+#### [GitHub Wiki page](https://github.com/AdityaChondke/MapMint4ME/wik)
+#### [Google Drive Folder with Videos & APK](https://drive.google.com/open?id=1Y0-mqf3mnpkvpKMNgYJbLYszM6_mas4Z)
