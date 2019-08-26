@@ -68,8 +68,8 @@ A tutorial on how to use added functionalities and detailed stepwise working of 
 ### Repositories worked on:
 ##### [Final Repository](https://github.com/AdityaChondke/MapMint4ME)
 ### Other repositories
-https://github.com/AdityaChondke/MapMint4ME_Test
-https://github.com/AdityaChondke/MapMint4ME2
-https://github.com/AdityaChondke/MapMint4ME3
-https://github.com/AdityaChondke/cloud_anchor_java
-https://github.com/AdityaChondke/ar-drawing-java
+* https://github.com/AdityaChondke/MapMint4ME_Test
+* https://github.com/AdityaChondke/MapMint4ME2
+* https://github.com/AdityaChondke/MapMint4ME3
+* https://github.com/AdityaChondke/cloud_anchor_java
+* https://github.com/AdityaChondke/ar-drawing-java
