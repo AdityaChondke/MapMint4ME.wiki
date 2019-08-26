@@ -25,6 +25,8 @@ MapMint is a geographic information system (GIS) software on the Internet which 
 
 MapMint4ME is an android application for MapMint web service. The android application is built on top of [ZOO-Project](http://zoo-project.org/). ZOO-Project is an open WPS platform. ZOO-Project acts as SDI for the android application and gives user convenience to built their map and application using MapServer and GDAL. The android application MapMint4ME is built on MapMint, so the structure of the data storage and processing is the same, and thus, it is essential to understand the architecture of MapMint.
 
+
+### Motivation: 
 The project focuses on **Adding Augmented Reality (AR) support to MapMint4ME Android Application**. The motivation for the project was to improve field data collection. The Augmented reality features allow the user to store more detailed information with support to draw in 3-D space, measure distances and drop markers for feature reference in realtime for better sharing and collection of features about a location.
 
 
